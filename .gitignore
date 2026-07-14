@@ -12,7 +12,7 @@ backend/.env
 frontend/.env
 
 prompt.md
-*.png
+Screenshot 2026-07-14 175031.png
 
 # Logs
 *.log

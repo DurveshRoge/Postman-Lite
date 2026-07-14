@@ -386,11 +386,15 @@ The following data is stored locally using **Browser Local Storage**:
 - ✅ Pretty JSON Response Viewer
 
 ---
-
 # 📸 Screenshots
-![alt text](image.png)
-![alt text](image-1.png)
-# 🚀 Future Improvements
+
+## ☀️ Light Mode
+
+![Light Mode](screenshots/normal.png)
+
+## 🌙 Dark Mode
+
+![Dark Mode](screenshots/darkmode.png)
 
 Possible future enhancements include:
 
