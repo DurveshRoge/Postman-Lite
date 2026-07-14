@@ -11,6 +11,9 @@ frontend/dist/
 backend/.env
 frontend/.env
 
+prompt.md
+*.png
+
 # Logs
 *.log
 
